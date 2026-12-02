@@ -1,0 +1,19 @@
+# tenant-webhook-retry-python
+
+> Python tenant onboarding with signed webhook delivery replay
+
+## What this repository proves
+
+User outcome: A small service that registers signed tenant events and re-drives failed deliveries with one key.
+Use case: tenant event recovery
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `InfraiClient`
+
+Infrai capabilities used: account.webhooks.register, account.webhooks.deliveries, queue.dlq.redrive
+Runnable entry points: see README.md
+Verification sources: `tests/test_tenant_webhook_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
